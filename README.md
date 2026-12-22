@@ -31,6 +31,7 @@ https://huuthoa298.github.io/Khoa-hoc-0.4-trang-tinh/
 ## Việc còn lại
 
 - [ ] Thay dữ liệu mẫu trong bảng bằng các bước và vai trò đúng với đơn vị.
-- [ ] Thêm bảng dữ liệu thật, ví dụ kết quả kiểm tra theo từng ngày hoặc từng ca.
+- [x] Thêm khung bảng "Kết quả kiểm tra theo ca" (cột: ngày, ca, bước, trạng thái, ghi chú).
+- [ ] Điền dữ liệu thật vào bảng "Kết quả kiểm tra theo ca".
 - [ ] Bật GitHub Pages (Settings → Pages → chọn nhánh `main`) và kiểm tra lại đường dẫn công khai.
 - [ ] Nhờ một vài trưởng ca xem thử trên điện thoại và góp ý.
