@@ -71,6 +71,7 @@
     .ok   { background: #e3f6e8; color: #1e6b34; }
     .wait { background: #fff4d6; color: #7a5400; }
     .fail { background: #fde4e4; color: #9b1c1c; }
+    .empty { color: #9aa5b1; }
     .note { font-size: 0.9rem; color: #616e7c; margin-top: 10px; }
 
     /* Màn hình nhỏ: bảng chuyển thành dạng thẻ */
@@ -166,6 +167,46 @@
         </tbody>
       </table>
       <p class="note">Dữ liệu trong bảng chỉ là ví dụ minh họa.</p>
+    </section>
+
+    <section>
+      <h2>Kết quả kiểm tra theo ca</h2>
+      <!-- Điền dữ liệu thật vào các ô có dấu "…". Thêm dòng bằng cách chép một khối <tr>…</tr>. -->
+      <table>
+        <thead>
+          <tr>
+            <th>Ngày</th>
+            <th>Ca</th>
+            <th>Bước</th>
+            <th>Trạng thái</th>
+            <th>Ghi chú</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Ngày" class="empty">…</td>
+            <td data-label="Ca" class="empty">…</td>
+            <td data-label="Bước" class="empty">…</td>
+            <td data-label="Trạng thái" class="empty">…</td>
+            <td data-label="Ghi chú" class="empty">…</td>
+          </tr>
+          <tr>
+            <td data-label="Ngày" class="empty">…</td>
+            <td data-label="Ca" class="empty">…</td>
+            <td data-label="Bước" class="empty">…</td>
+            <td data-label="Trạng thái" class="empty">…</td>
+            <td data-label="Ghi chú" class="empty">…</td>
+          </tr>
+          <tr>
+            <td data-label="Ngày" class="empty">…</td>
+            <td data-label="Ca" class="empty">…</td>
+            <td data-label="Bước" class="empty">…</td>
+            <td data-label="Trạng thái" class="empty">…</td>
+            <td data-label="Ghi chú" class="empty">…</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="note">Bảng đang để trống, chờ điền kết quả kiểm tra thật.</p>
     </section>
   </main>
 </body>
