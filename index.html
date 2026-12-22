@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quy trình kiểm tra thiết bị hằng ngày</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      color: #1f2933;
+      background: #f4f6f8;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+    header {
+      border-bottom: 3px solid #1d6fa5;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+    }
+    h1 {
+      font-size: 1.9rem;
+      line-height: 1.25;
+      margin: 0 0 4px;
+      color: #12466b;
+    }
+    .subtitle { margin: 0; color: #52606d; }
+    h2 {
+      font-size: 1.3rem;
+      margin: 32px 0 12px;
+      color: #12466b;
+    }
+    p { margin: 0 0 14px; }
+    section {
+      background: #fff;
+      border-radius: 10px;
+      padding: 4px 20px 16px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    ol { padding-left: 1.4em; margin: 0; }
+    ol li { margin-bottom: 10px; }
+    ol li strong { color: #12466b; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid #e4e7eb;
+      vertical-align: top;
+    }
+    th { background: #e8f1f8; color: #12466b; }
+    .status {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .ok   { background: #e3f6e8; color: #1e6b34; }
+    .wait { background: #fff4d6; color: #7a5400; }
+    .fail { background: #fde4e4; color: #9b1c1c; }
+    .note { font-size: 0.9rem; color: #616e7c; margin-top: 10px; }
+
+    /* Màn hình nhỏ: bảng chuyển thành dạng thẻ */
+    @media (max-width: 600px) {
+      body { font-size: 16px; }
+      main { padding: 20px 12px 32px; }
+      h1 { font-size: 1.5rem; }
+      section { padding: 4px 14px 14px; }
+      thead { display: none; }
+      table, tbody, tr, td { display: block; width: 100%; }
+      tr {
+        border: 1px solid #e4e7eb;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        padding: 6px 0;
+      }
+      td {
+        border: none;
+        padding: 4px 12px;
+        display: flex;
+        gap: 10px;
+      }
+      td::before {
+        content: attr(data-label);
+        flex: 0 0 120px;
+        font-weight: 600;
+        color: #52606d;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Quy trình kiểm tra thiết bị hằng ngày</h1>
+      <p class="subtitle">Tài liệu giới thiệu dành cho trưởng ca</p>
+    </header>
+
+    <section>
+      <h2>Mục đích</h2>
+      <p>Quy trình này giúp trưởng ca nắm được tình trạng thiết bị ngay từ đầu ca, phát hiện sớm các dấu hiệu bất thường như tiếng ồn lạ, rò rỉ, nhiệt độ cao hoặc cảnh báo trên bảng điều khiển, trước khi chúng trở thành sự cố.</p>
+      <p>Việc kiểm tra theo một trình tự thống nhất giúp mọi ca làm việc thực hiện giống nhau, không bỏ sót hạng mục, đồng thời tạo ra dữ liệu ghi chép liên tục để so sánh giữa các ngày và các ca.</p>
+      <p>Kết quả kiểm tra là cơ sở để trưởng ca quyết định vận hành bình thường, theo dõi thêm hay báo cho bộ phận bảo trì, góp phần bảo đảm an toàn cho người lao động và duy trì hoạt động ổn định.</p>
+    </section>
+
+    <section>
+      <h2>5 bước kiểm tra</h2>
+      <ol>
+        <li><strong>Nhận bàn giao ca:</strong> đọc sổ giao ca, nắm các tồn tại và lưu ý của ca trước.</li>
+        <li><strong>Quan sát bên ngoài:</strong> kiểm tra vỏ máy, đường ống, dây dẫn; tìm vết rò rỉ, nứt vỡ hoặc lỏng lẻo.</li>
+        <li><strong>Kiểm tra thông số vận hành:</strong> đối chiếu nhiệt độ, áp suất, dòng điện với giới hạn cho phép.</li>
+        <li><strong>Kiểm tra thiết bị an toàn:</strong> nút dừng khẩn cấp, che chắn, bình chữa cháy và biển báo.</li>
+        <li><strong>Ghi chép và báo cáo:</strong> cập nhật kết quả vào sổ, báo ngay các bất thường cho bộ phận liên quan.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Bảng theo dõi mẫu</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Bước</th>
+            <th>Người phụ trách</th>
+            <th>Trạng thái</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Bước">1. Nhận bàn giao ca</td>
+            <td data-label="Người phụ trách">Trưởng ca</td>
+            <td data-label="Trạng thái"><span class="status ok">Đã xong</span></td>
+          </tr>
+          <tr>
+            <td data-label="Bước">2. Quan sát bên ngoài</td>
+            <td data-label="Người phụ trách">Nhân viên vận hành A</td>
+            <td data-label="Trạng thái"><span class="status ok">Đã xong</span></td>
+          </tr>
+          <tr>
+            <td data-label="Bước">3. Kiểm tra thông số vận hành</td>
+            <td data-label="Người phụ trách">Nhân viên vận hành B</td>
+            <td data-label="Trạng thái"><span class="status wait">Đang làm</span></td>
+          </tr>
+          <tr>
+            <td data-label="Bước">4. Kiểm tra thiết bị an toàn</td>
+            <td data-label="Người phụ trách">Nhân viên an toàn</td>
+            <td data-label="Trạng thái"><span class="status fail">Cần xử lý</span></td>
+          </tr>
+          <tr>
+            <td data-label="Bước">5. Ghi chép và báo cáo</td>
+            <td data-label="Người phụ trách">Trưởng ca</td>
+            <td data-label="Trạng thái"><span class="status wait">Chưa làm</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="note">Dữ liệu trong bảng chỉ là ví dụ minh họa.</p>
+    </section>
+  </main>
+</body>
+</html>
